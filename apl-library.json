@@ -1,0 +1,20 @@
+{
+  "name": "code_ast",
+  "package": "code_ast",
+  "version": "1.0.0",
+  "title": "مكتبة code_ast — مكتبة code_ast للغة APL للغة APL",
+  "description": "مكتبة code_ast للغة APL. كلمات عربية للغة APL تلف حزمة code_ast.",
+  "entry": "code_ast_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "code_ast"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "code_ast"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-code_ast"
+}
