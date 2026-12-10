@@ -3,7 +3,7 @@
  "package": "code_ast",
  "version": "1.0.0",
  "title": "مكتبة code_ast للغة APL",
- "description": "مكتبة code_ast للغة APL. كلمات عربية للغة APL تلف حزمة code_ast.",
+ "description": "تحليل بنية الكود لأي لغة برمجة بأسماء عربية: إعدادات المحلل وشجرة البنية.",
  "entry": "code_ast_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
