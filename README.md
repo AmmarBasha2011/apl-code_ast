@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة code_ast للغة APL
 
 مكتبة code_ast للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `code_ast`.
